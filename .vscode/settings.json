@@ -1,0 +1,6 @@
+{
+  "terminal.integrated.env.windows": {
+    "HEX_CACERTS_PATH": "${workspaceFolder}\\cacert.pem",
+    "SSL_CERT_FILE": "${workspaceFolder}\\cacert.pem"
+  }
+}
